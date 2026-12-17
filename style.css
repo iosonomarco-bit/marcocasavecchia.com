@@ -1,0 +1,77 @@
+/* marcocasavecchia.com — one stylesheet for three pages. No external requests, no cookies. */
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/EBGaramond-MediumItalic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+
+:root {
+  --green: #24483a;
+  --green-dark: #1b3a2e;
+  --paper: #fbf9f4;
+  --ink: #1d1f1e;
+  --muted: #55605b;
+  --rule: #d9ddd6;
+  --measure: 36rem;
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif; line-height: 1.55;
+  -webkit-font-smoothing: antialiased; font-variant-numeric: oldstyle-nums;
+}
+a { color: var(--green); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--green-dark); }
+a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+
+.site-header { background: var(--green); color: #fff; }
+.site-header .inner { max-width: 60rem; margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.site-name { color: #fff; text-decoration: none; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.85rem; font-weight: 500; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.4rem; }
+nav a { color: #fff; text-decoration: none; font-size: 1rem; opacity: 0.85; }
+nav a:hover, nav a[aria-current="page"] { opacity: 1; text-decoration: underline; color: #fff; }
+
+main { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem 4rem; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 16rem) minmax(0, 1fr); gap: 3rem; align-items: center; padding: 3.5rem 0 2.5rem; border-bottom: 1px solid var(--rule); }
+.hero img { width: 100%; height: auto; display: block; box-shadow: 0 1px 2px rgba(0,0,0,0.12), 0 8px 24px rgba(27,58,46,0.18); }
+.hero h1 { font-weight: 500; font-size: 2.6rem; line-height: 1.08; margin: 0 0 0.6rem; color: var(--green-dark); }
+.hero h1 em { font-weight: 500; }
+.subtitle { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.2rem; max-width: 30rem; }
+.byline { letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.85rem; margin: 0 0 1.6rem; }
+.buy { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.buy a, .buy span { display: inline-block; padding: 0.45rem 0.9rem; border: 1px solid var(--green); border-radius: 2px; text-decoration: none; font-size: 0.98rem; }
+.buy span { color: var(--muted); border-color: var(--rule); }
+.note { font-size: 0.92rem; color: var(--muted); margin-top: 0.8rem; }
+
+section { padding: 2.2rem 0 0.4rem; }
+section > * { max-width: var(--measure); }
+h2 { font-weight: 500; font-size: 1.55rem; color: var(--green-dark); margin: 0 0 0.8rem; }
+h3 { font-weight: 500; font-size: 1.15rem; margin: 1.6rem 0 0.4rem; }
+p { margin: 0 0 1rem; }
+.lead { font-size: 1.2rem; font-style: italic; }
+
+.settings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; max-width: none; margin-top: 1rem; }
+.settings div { border-top: 2px solid var(--green); padding-top: 0.7rem; }
+.settings h3 { margin-top: 0; }
+
+.contents { columns: 2 18rem; column-gap: 2.5rem; max-width: none; padding: 0; list-style: none; }
+.contents > li { break-inside: avoid; margin: 0 0 1rem; }
+.contents strong { font-weight: 500; display: block; }
+.contents ul { list-style: none; padding: 0; margin: 0.2rem 0 0; color: var(--muted); font-size: 0.96rem; }
+
+.faq dt { font-weight: 500; margin-top: 1.2rem; }
+.faq dd { margin: 0.2rem 0 0; }
+
+.notice { border-left: 3px solid var(--green); padding: 0.4rem 0 0.4rem 1rem; }
+
+.site-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+.site-footer .inner { max-width: 60rem; margin: 0 auto; padding: 1.5rem; }
+
+@media (max-width: 44rem) {
+  html { font-size: 106%; }
+  .hero { grid-template-columns: 1fr; gap: 1.8rem; padding-top: 2rem; }
+  .hero img { max-width: 13rem; }
+  .hero h1 { font-size: 2.1rem; }
+  .settings { grid-template-columns: 1fr; }
+}
