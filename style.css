@@ -64,6 +64,9 @@ p { margin: 0 0 1rem; }
 .faq dt { font-weight: 500; margin-top: 1.2rem; }
 .faq dd { margin: 0.2rem 0 0; }
 
+.work-list { padding-left: 1.2rem; margin: 0 0 1rem; }
+.work-list li { margin: 0 0 0.6rem; }
+
 .notice { border-left: 3px solid var(--green); padding: 0.4rem 0 0.4rem 1rem; }
 
 .site-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
