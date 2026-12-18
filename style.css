@@ -93,4 +93,7 @@ p { margin: 0 0 1rem; }
 .choices li { margin: 0.15rem 0; }
 .ex-box { border-top: 1px solid var(--green); border-bottom: 1px solid var(--green); padding: 0.9rem 0 0.1rem; margin: 2rem 0 0; }
 .ex-box strong { font-weight: 500; }
+.sketch { margin: 1.6rem 0 2rem; max-width: 22rem; }
+.sketch img { width: 100%; height: auto; display: block; }
+.sketch figcaption { font-size: 0.95rem; color: var(--muted); margin-top: 0.6rem; }
 .sample-end { border-top: 1px solid var(--rule); margin-top: 2.5rem; }
