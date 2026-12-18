@@ -75,3 +75,18 @@ p { margin: 0 0 1rem; }
   .hero h1 { font-size: 2.1rem; }
   .settings { grid-template-columns: 1fr; }
 }
+
+/* sample.html — one exercise from the book (18 Dec 2026) */
+.sample-intro { border-bottom: 1px solid var(--rule); padding-bottom: 1.2rem; }
+.eyebrow { letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.85rem; color: var(--muted); margin: 0 0 0.6rem; }
+.exercise { max-width: var(--measure); padding-top: 2rem; }
+.exercise h1.ex-title { font-weight: 500; font-size: 2rem; line-height: 1.15; color: var(--green-dark); margin: 0 0 0.6rem; }
+.ex-num { color: var(--muted); margin-right: 0.3rem; }
+.ex-entry { font-size: 1.15rem; margin-bottom: 1.4rem; }
+.exercise h2 { margin-top: 2rem; }
+.exercise h3 { font-size: 1.05rem; margin: 1.4rem 0 0.4rem; }
+.choices { list-style: none; padding: 0; margin: 0 0 1rem; }
+.choices li { margin: 0.15rem 0; }
+.ex-box { border-top: 1px solid var(--green); border-bottom: 1px solid var(--green); padding: 0.9rem 0 0.1rem; margin: 2rem 0 0; }
+.ex-box strong { font-weight: 500; }
+.sample-end { border-top: 1px solid var(--rule); margin-top: 2.5rem; }
